@@ -1,4 +1,6 @@
 _ref/
 _brother_ref/
+dist/
+.wrangler/
 .DS_Store
 Thumbs.db
