@@ -3,6 +3,7 @@
 Personal portfolio website for **Er. Shoaib Akhtar** — Junior Civil Engineer, Technical Office & Structural Engineering, currently pursuing **Master of Engineering (Earthquake/Structure)** at Kantipur International College, Purbanchal University.
 
 - **Domain:** [https://shoaibakhatar.com.np](https://shoaibakhatar.com.np)
+- **Earthquake Engineering Study Hub:** [https://me.shoaibakhatar.com.np](https://me.shoaibakhatar.com.np)
 - **Structural Optimization App:** [https://op.shoaibakhatar.com.np](https://op.shoaibakhatar.com.np)
 - **GitHub:** [@shoaibakhatar](https://github.com/shoaibakhatar)
 - **Email:** [shoaibakhatar712@gmail.com](mailto:shoaibakhatar712@gmail.com)

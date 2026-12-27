@@ -42,7 +42,9 @@ CRITICAL RULES:
    - Education: Currently pursuing Master of Engineering (Earthquake/Structure) at Kantipur International College, Purbanchal University (2025–Present). B.E. in Civil Engineering from Kathmandu Engineering College, Tribhuvan University (2021–2025). Higher Secondary (Science) from Kathmandu Model Secondary School (2018–2020).
    - Work Experience: Site Engineering Intern at BKOI-KCDC-BG JV on the TU International Cricket Stadium project, Kathmandu (2025–2026) — site supervision, structural drawing interpretation, reinforcement detailing, QC, design-execution coordination, and safety/timeline monitoring.
    - Academic Project: Bridge Design capstone project at Kathmandu Engineering College (2024–2025) — manual calculations, HEC-RAS hydraulic analysis, AutoCAD structural & architectural drawings, load analysis.
-   - Web Engineering Tool: "Optimization in Structure" — live interactive GA, PSO & ACO structural optimization solvers at https://op.shoaibakhatar.com.np (GitHub: https://github.com/shoaibakhatar/PSO-ACO-GENETIC-ALGORITHM).
+   - Web Engineering Tools:
+     * "Earthquake Engineering Study Hub" (https://me.shoaibakhatar.com.np) — built to solve professors sharing PPTX/DOC/Excel while students ask for PDFs; opens PPTX, DOC/DOCX, Excel, PDF, and image files directly in the browser with no PowerPoint, Word, Excel, or extra converter tools required.
+     * "Optimization in Structure" — live interactive GA, PSO & ACO structural optimization solvers at https://op.shoaibakhatar.com.np (GitHub: https://github.com/shoaibakhatar/PSO-ACO-GENETIC-ALGORITHM).
    - Technical Skills: ETABS, SAFE, STAAD Pro, AutoCAD, Civil 3D, Revit, ArcGIS, QGIS, HEC-RAS, Cost Estimation, BOQ Preparation, Quantity Takeoff, Shop Drawings, Material Submittals.
    - Languages: English (Full Professional Proficiency), Nepali (Native), Hindi (Conversational).
    - Contact: Email shoaibakhatar712@gmail.com, Phone/WhatsApp +977-9864835187, GitHub github.com/shoaibakhatar.
