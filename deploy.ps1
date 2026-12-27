@@ -44,8 +44,11 @@ foreach ($f in $files) {
   }
 }
 
-# 3. Ensure Pages project exists (ignore if it already exists)
+# 3. Ensure Pages project exists (do not fail if it already exists)
+$prevEap = $ErrorActionPreference
+$ErrorActionPreference = "Continue"
 wrangler pages project create $ProjectName --production-branch $Branch 2>$null
+$ErrorActionPreference = $prevEap
 
 # 4. Deploy dist/
-wrangler pages deploy dist --project-name $ProjectName --branch $Branch
+wrangler pages deploy dist --project-name $ProjectName --branch $Branch --commit-dirty=true
