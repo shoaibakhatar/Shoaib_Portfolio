@@ -876,6 +876,7 @@
 
             <input type="hidden" name="_captcha" value="false">
             <input type="hidden" name="_template" value="table">
+            <input type="text" name="website" id="form-website" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
 
             <div class="form-group">
               <label for="form-name">Your Name</label>
@@ -1507,13 +1508,23 @@
         finally { clearTimeout(timer); }
       };
 
+      const website = (document.getElementById('form-website')?.value || '').trim();
       try {
         let response = await fetchWithAbort('/api/contact', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-          body: JSON.stringify({ name, email, subject, message })
+          body: JSON.stringify({ name, email, subject, message, website })
         }, 6000);
         let data = await parseSafeJson(response);
+
+        if (response.status === 429) {
+          if (toast) {
+            toast.className = 'form-toast error';
+            toast.textContent = (data && data.error) || 'Too many messages sent. Please wait or use WhatsApp.';
+            toast.style.display = 'block';
+          }
+          return;
+        }
 
         if (response.status === 404 || response.status === 405 || (data && data.configured === false)) {
           response = await fetchWithAbort('https://formsubmit.co/ajax/shoaibakhatar712@gmail.com', {
@@ -1816,6 +1827,10 @@ Facts: Junior Civil Engineer | Technical Office | Structural. Kathmandu, Nepal (
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ message: userText, currentDate: new Date().toDateString() })
         });
+        if (res.status === 429) {
+          const errData = await res.json().catch(() => ({}));
+          return escapeHtml(errData.error || 'Rate limit reached. Please wait a moment.');
+        }
         if (res.ok) {
           const data = await res.json();
           if (data && data.reply) return formatMarkdown(data.reply);
