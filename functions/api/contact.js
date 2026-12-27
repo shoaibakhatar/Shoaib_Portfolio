@@ -112,13 +112,6 @@ export async function onRequestPost({ request, env }) {
   }
 
   const targetEmail = env.CONTACT_TO_EMAIL || 'shoaibakhatar712@gmail.com';
-  const hasProvider = Boolean(env.RESEND_API_KEY || env.WEB3FORMS_ACCESS_KEY);
-  if (!hasProvider) {
-    return new Response(
-      JSON.stringify({ ok: false, configured: false, error: 'No server mail provider key configured' }),
-      { status: 503, headers }
-    );
-  }
 
   try {
     if (env.RESEND_API_KEY) {
@@ -161,7 +154,45 @@ export async function onRequestPost({ request, env }) {
       return new Response(JSON.stringify({ ok: true, provider: 'web3forms' }), { status: 200, headers });
     }
 
-    return new Response(JSON.stringify({ ok: false, configured: false }), { status: 503, headers });
+    // Default zero-key relay via FormSubmit (server-side avoids adblock/CORS issues)
+    const fsRes = await fetch(`https://formsubmit.co/ajax/${encodeURIComponent(targetEmail)}`, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        Accept: 'application/json',
+        Origin: 'https://shoaibakhatar.com.np',
+        Referer: 'https://shoaibakhatar.com.np/'
+      },
+      body: JSON.stringify({
+        name,
+        email,
+        _subject: `[Portfolio] ${subject} — ${name}`,
+        _replyto: email,
+        _captcha: 'false',
+        _template: 'table',
+        message
+      })
+    });
+    const fsRaw = await fsRes.text();
+    let fsData = {};
+    try { fsData = JSON.parse(fsRaw); } catch { fsData = { message: fsRaw.slice(0, 180) }; }
+    const fsMsg = String(fsData.message || '');
+    const fsOk = fsRes.ok && (fsData.success === true || fsData.success === 'true');
+    const needsActivation = /activat/i.test(fsMsg);
+
+    if (fsOk) {
+      return new Response(JSON.stringify({ ok: true, provider: 'formsubmit' }), { status: 200, headers });
+    }
+    if (needsActivation) {
+      return new Response(
+        JSON.stringify({ ok: false, needsActivation: true, message: fsMsg }),
+        { status: 202, headers }
+      );
+    }
+    return new Response(
+      JSON.stringify({ ok: false, configured: false, error: fsMsg || `FormSubmit HTTP ${fsRes.status}` }),
+      { status: 502, headers }
+    );
   } catch (err) {
     return new Response(
       JSON.stringify({ ok: false, configured: true, error: err?.message || 'Mail delivery failed' }),

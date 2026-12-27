@@ -1526,7 +1526,7 @@
           return;
         }
 
-        if (response.status === 404 || response.status === 405 || (data && data.configured === false)) {
+        if (response.status === 404 || response.status === 405) {
           response = await fetchWithAbort('https://formsubmit.co/ajax/shoaibakhatar712@gmail.com', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
