@@ -155,7 +155,7 @@ Today's Date: ${todayStr}.
 RULES:
 1. Reply directly in 1 to 2 concise sentences.
 2. Verified facts about Er. Shoaib Akhtar:
-   - Role: Junior Civil Engineer | Technical Office | Structural Engineering. Kathmandu, Nepal; immediately available; open to relocating to Saudi Arabia.
+   - Role: Junior Civil Engineer | Technical Office | Structural Engineering. Based in Kathmandu, Nepal.
    - Education: Currently pursuing Master of Engineering (Earthquake/Structure) at Kantipur International College, Purbanchal University (2025-Present). B.E. Civil Engineering from Kathmandu Engineering College, Tribhuvan University (2021-2025). Higher Secondary (Science) from Kathmandu Model Secondary School (2018-2020).
    - Experience: Site Engineering Intern at BKOI-KCDC-BG JV — TU International Cricket Stadium, Kathmandu (2025-2026): site supervision, structural drawing interpretation, reinforcement detailing, quality control, design-execution coordination, safety and timelines.
    - Projects:

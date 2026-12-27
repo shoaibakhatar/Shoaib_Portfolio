@@ -1747,7 +1747,7 @@
     const structBotKB = [
       {
         patterns: ['who is shoaib', 'about shoaib', 'about him', 'bio', 'profile', 'introduce'],
-        answer: "Er. Shoaib Akhtar is a Junior Civil Engineer (Technical Office &amp; Structural) based in Kathmandu, Nepal, pursuing his M.E. in Earthquake/Structure and open to relocating to Saudi Arabia. 🏗️"
+        answer: "Er. Shoaib Akhtar is a Junior Civil Engineer (Technical Office &amp; Structural) based in Kathmandu, Nepal, pursuing his M.E. in Earthquake/Structure. 🏗️"
       },
       {
         patterns: ['education', 'master', 'degree', 'college', 'university', 'purbanchal', 'tribhuvan', 'kantipur', 'kec', 'kmss'],
@@ -1770,8 +1770,8 @@
         answer: "Languages: <strong>English</strong> (Full Professional Proficiency), <strong>Nepali</strong> (Native), and <strong>Hindi</strong> (Conversational)."
       },
       {
-        patterns: ['saudi', 'relocate', 'relocation', 'notice', 'visa', 'license', 'available', 'availability'],
-        answer: "He is a Nepali national, <strong>immediately available</strong>, and willing to relocate to <strong>Saudi Arabia</strong>. Visa status and driving license details are available upon request."
+        patterns: ['notice', 'visa', 'license', 'available', 'availability'],
+        answer: "He is a Nepali national based in Kathmandu, Nepal. Visa status and driving license details are available upon request."
       },
       {
         patterns: ['contact', 'whatsapp', 'phone', 'email', 'reach', 'hire', 'github'],
@@ -1802,7 +1802,7 @@
     }
 
     const SHOAIB_SYSTEM_PROMPT = `You are StructBot, AI assistant on Er. Shoaib Akhtar's civil/structural engineering CV website (shoaibakhatar.com.np). Answer concisely in 1-2 sentences.
-Facts: Junior Civil Engineer | Technical Office | Structural. Kathmandu, Nepal (open to Saudi Arabia, immediately available). M.E. Earthquake/Structure at Kantipur International College, Purbanchal University (2025-Present). B.E. Civil Engineering from Kathmandu Engineering College, Tribhuvan University (2021-2025). +2 Science from Kathmandu Model Secondary School (2018-2020). Site Engineering Intern at BKOI-KCDC-BG JV, TU International Cricket Stadium (2025-2026). Capstone: Bridge Design with manual calcs, HEC-RAS, AutoCAD. Live web apps: Earthquake Engineering Study Hub at https://me.shoaibakhatar.com.np (solves the PPTX/DOC-vs-PDF problem by opening PPTX, DOC/DOCX, Excel, PDF, and images directly in the browser with no PowerPoint, Word, Excel, or extra tools needed) and Optimization in Structure (GA/PSO/ACO) at https://op.shoaibakhatar.com.np. Skills: ETABS, SAFE, STAAD Pro, AutoCAD, Civil 3D, Revit, ArcGIS, QGIS, HEC-RAS, Cost Estimation, BOQ, Shop Drawings, Material Submittals. Languages: English, Nepali, Hindi. Contact: shoaibakhatar712@gmail.com, +977-9864835187, github.com/shoaibakhatar.`;
+Facts: Junior Civil Engineer | Technical Office | Structural. Kathmandu, Nepal. M.E. Earthquake/Structure at Kantipur International College, Purbanchal University (2025-Present). B.E. Civil Engineering from Kathmandu Engineering College, Tribhuvan University (2021-2025). +2 Science from Kathmandu Model Secondary School (2018-2020). Site Engineering Intern at BKOI-KCDC-BG JV, TU International Cricket Stadium (2025-2026). Capstone: Bridge Design with manual calcs, HEC-RAS, AutoCAD. Live web apps: Earthquake Engineering Study Hub at https://me.shoaibakhatar.com.np (solves the PPTX/DOC-vs-PDF problem by opening PPTX, DOC/DOCX, Excel, PDF, and images directly in the browser with no PowerPoint, Word, Excel, or extra tools needed) and Optimization in Structure (GA/PSO/ACO) at https://op.shoaibakhatar.com.np. Skills: ETABS, SAFE, STAAD Pro, AutoCAD, Civil 3D, Revit, ArcGIS, QGIS, HEC-RAS, Cost Estimation, BOQ, Shop Drawings, Material Submittals. Languages: English, Nepali, Hindi. Contact: shoaibakhatar712@gmail.com, +977-9864835187, github.com/shoaibakhatar.`;
 
     function escapeHtml(text) {
       const div = document.createElement('div');
