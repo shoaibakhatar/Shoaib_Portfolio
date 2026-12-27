@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://shoaibakhatar.com.np/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://shoaibakhatar.com.np/shoaib_portrait.png</image:loc>
+      <image:title>Er. Shoaib Akhtar — Civil &amp; Structural Engineer</image:title>
+      <image:caption>Profile portrait of Er. Shoaib Akhtar, Junior Civil Engineer pursuing M.E. in Earthquake/Structure</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://shoaibakhatar.com.np/optimization_in_structure.png</image:loc>
+      <image:title>Optimization in Structure — PSO, ACO &amp; Genetic Algorithm Toolkit</image:title>
+      <image:caption>Structural optimization web application by Er. Shoaib Akhtar</image:caption>
+    </image:image>
+  </url>
+</urlset>
