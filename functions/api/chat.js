@@ -167,7 +167,8 @@ RULES:
    - Contact: Email shoaibakhatar712@gmail.com, Phone/WhatsApp +977-9864835187, GitHub github.com/shoaibakhatar.
 3. Never invent projects or credentials not listed above.`;
 
-  const candidateModels = ['gemini-2.5-flash-lite', 'gemini-2.5-flash'];
+  // Always use free-tier Flash-Lite models first (no paid Pro models)
+  const candidateModels = ['gemini-flash-lite-latest', 'gemini-3.1-flash-lite', 'gemini-2.5-flash'];
   let lastError = null;
 
   for (const model of candidateModels) {

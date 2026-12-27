@@ -50,7 +50,8 @@ CRITICAL RULES:
    - Contact: Email shoaibakhatar712@gmail.com, Phone/WhatsApp +977-9864835187, GitHub github.com/shoaibakhatar.
 3. For general engineering or factual questions, respond directly and concisely in 1–2 sentences.`;
 
-    const candidateModels = ['gemini-2.5-flash-lite', 'gemini-2.5-flash', 'gemini-2.0-flash'];
+    // Always use free-tier Flash-Lite models first (no paid Pro models)
+    const candidateModels = ['gemini-flash-lite-latest', 'gemini-3.1-flash-lite', 'gemini-2.5-flash'];
     let lastError = null;
 
     for (const model of candidateModels) {

@@ -1840,7 +1840,7 @@ Facts: Junior Civil Engineer | Technical Office | Structural. Kathmandu, Nepal (
       const customKey = localStorage.getItem('structbot_gemini_key');
       if (customKey) {
         try {
-          const geminiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:generateContent?key=${encodeURIComponent(customKey)}`;
+          const geminiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-lite-latest:generateContent?key=${encodeURIComponent(customKey)}`;
           const directRes = await fetch(geminiUrl, {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
